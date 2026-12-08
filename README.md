@@ -26,3 +26,7 @@ This project has no affiliation with the National Weather Service (NWS). Use of 
 Per guidelines, NWS data is provided as-is with no warranties. All manipulation of the source material imported in this project (including text formatting, abbreviation expansion, and text-to-speech generation) are error-prone and will at times produce unintelligible, misleading, or incorrect interpretations of the data. The tool cannot fix typos or anticipate all formatting variations in the source material. The output of this tool cannot be used for safety-critical applications.
 
 This tool provided on an 'as is' basis, without warranties of any kind, either express or implied. The author expressly disclaims all warranties, whether express or implied, including, but not limited to, the implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+## TODO
+* Additional text replacement cases for sanitizing text for TTS
+* Figure out more reliable timing for the automation
